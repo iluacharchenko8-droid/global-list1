@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0f1f;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+        .container {
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #9c54ff, #ff6b9d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .subtitle {
+            color: #ffffff99;
+            margin-bottom: 30px;
+        }
+        .auth-card {
+            background: rgba(20, 15, 35, 0.8);
+            backdrop-filter: blur(10px);
+            border: 2px solid #9c54ff4d;
+            border-radius: 30px;
+            padding: 40px 30px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        .input-field {
+            margin-bottom: 20px;
+            position: relative;
+        }
+        .input-field input {
+            width: 100%;
+            padding: 15px;
+            background: #0000004d;
+            border: 2px solid #9c54ff4d;
+            border-radius: 15px;
+            color: white;
+            font-size: 1rem;
+            outline: none;
+        }
+        .input-field input:focus {
+            border-color: #9c54ff;
+        }
+        .auth-button {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(45deg, #9c54ff, #ff6b9d);
+            border: none;
+            border-radius: 15px;
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .auth-button:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 30px #9c54ff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="auth-card">
+            <h1>GLOBAL<span style="color: #9c54ff;">LIST</span></h1>
+            <p class="subtitle">Войди в свою вселенную</p>
+            
+            <form id="authForm">
+                <div class="input-field">
+                    <input type="text" id="username" placeholder="Никнейм" value="Geroy777" required>
+                </div>
+                <div class="input-field">
+                    <input type="password" id="password" placeholder="Пароль" value="admin200803" required>
+                </div>
+                <button type="submit" class="auth-button">Войти</button>
+            </form>
+            
+            <p style="color: #ffffff99; margin-top: 20px; font-size: 0.9rem;">
+                Создатель: Geroy777 (ID: 888-888-888)
+            </p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('authForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Добро пожаловать, Geroy777! Сайт работает! 🎉');
+        });
+    </script>
+</body>
+</html>
